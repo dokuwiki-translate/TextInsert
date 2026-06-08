@@ -1,0 +1,16 @@
+Tento panel umožňuje pridávať a odstraňovať makrá a ich náhradné texty a upravovať ich po uložení. Názov makra môže obsahovať písmená, číslice, podčiarkovníky, pomlčky a bodky. Napríklad: ''Macro_one.txt''. Náhradné texty môžu obsahovať HTML a mať ľubovoľnú dĺžku.
+
+Naraz môžete pridať až šesť makier. Šieste je textová oblasť, ktorá umožňuje dlhšie texty.
+Zadajte názov makra do stĺpca **Makro** a texty, ktoré reprezentujú, do stĺpca
+**Náhrada**. 
+
+
+Odstraňovanie je neobmedzené; označte políčka pri makrách, ktoré sa majú odstrániť, a kliknite na
+tlačidlo **Odstrániť** v spodnej časti obrazovky. Úpravy sa robia cez obrazovku úprav, kde sa zobrazia
+všetky vaše makrá. Môžete upraviť texty ľubovoľného počtu makier.
+
+
+Zoznam makier sa neobnoví, kým nepotvrdíte úpravy, pridania alebo odstránenia
+kliknutím na príslušné tlačidlo v spodnej časti obrazovky.
+
+
